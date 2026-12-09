@@ -8,23 +8,21 @@ export const skillCategories: SkillCategory[] = [
     category: "Languages",
     skills: [
       { name: "Python", icon: `${DI}/python/python-original.svg` },
-      { name: "Java", icon: `${DI}/java/java-original.svg` },
       { name: "JavaScript", icon: `${DI}/javascript/javascript-original.svg` },
       { name: "SQL", icon: `${DI}/mysql/mysql-original.svg` },
-      { name: "HTML5", icon: `${DI}/html5/html5-original.svg` },
-      { name: "CSS3", icon: `${DI}/css3/css3-original.svg` },
+      { name: "HTML", icon: `${DI}/html5/html5-original.svg` },
+      { name: "CSS", icon: `${DI}/css3/css3-original.svg` },
     ],
   },
   {
-    category: "Web & Backend",
+    category: "Development",
     skills: [
       { name: "React.js", icon: `${DI}/react/react-original.svg` },
       { name: "Node.js", icon: `${DI}/nodejs/nodejs-original.svg` },
       { name: "Express.js", icon: `${DI}/express/express-original.svg` },
       { name: "Flask", icon: `${DI}/flask/flask-original.svg` },
       { name: "REST APIs", icon: `${SI}/swagger/85EA2D` },
-      // JWT icon was black (#000000) and invisible on the dark background
-      { name: "JWT", icon: `${SI}/jsonwebtokens/D63AFF` },
+      { name: "Streamlit", icon: `${SI}/streamlit/FF4B4B` },
     ],
   },
   {
@@ -32,17 +30,23 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "MongoDB", icon: `${DI}/mongodb/mongodb-original.svg` },
       { name: "MySQL", icon: `${DI}/mysql/mysql-original.svg` },
+      { name: "SQLite", icon: `${SI}/sqlite/003B57` },
       { name: "Git", icon: `${DI}/git/git-original.svg` },
       { name: "GitHub", icon: `${DI}/github/github-original.svg` },
       { name: "Postman", icon: `${SI}/postman/FF6C37` },
-      { name: "CI/CD", icon: `${DI}/githubactions/githubactions-original.svg` },
     ],
   },
   {
-    category: "AI & Computer Vision",
+    category: "Technologies & Methodologies",
     skills: [
-      { name: "OpenCV", icon: `${DI}/opencv/opencv-original.svg` },
-      { name: "PyMuPDF", icon: `${DI}/python/python-original.svg` },
+      { name: "JWT Authentication", icon: `${SI}/jsonwebtokens/D63AFF` },
+      { name: "Socket.IO", icon: `${SI}/socketdotio/010101` },
+      { name: "IBM watsonx.ai", icon: `${SI}/ibm/054ADA` },
+      { name: "IBM Granite", icon: `${SI}/ibm/054ADA` },
+      { name: "RAG", icon: `${DI}/python/python-original.svg` },
+      { name: "Agile/Scrum", icon: `${SI}/jira/0052CC` },
+      { name: "Code Reviews", icon: `${DI}/github/github-original.svg` },
+      { name: "Version Control", icon: `${DI}/git/git-original.svg` },
     ],
   },
 ];
