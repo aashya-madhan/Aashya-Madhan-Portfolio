@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Github, Globe2 } from "lucide-react";
+import { Github, Globe2 } from "lucide-react";
 import { projects } from "~/data/projects";
 import { AnimatedSection } from "~/components/ui/AnimatedSection";
 import { ProjectCard } from "~/components/ui/ProjectCard";
@@ -12,6 +12,7 @@ import type { Project } from "~/types/data";
 
 export function Projects() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const projectCount = String(projects.length).padStart(2, "0");
 
   return (
     <AnimatedSection id="projects" className="scroll-mt-20">
@@ -21,7 +22,9 @@ export function Projects() {
             <p className="section-kicker">02 — Selected work</p>
             <h2 className="lux-section-title">Projects<span>.</span></h2>
           </div>
-          <p className="max-w-sm text-sm leading-7 text-[#8e887d]">Three projects, three real problems: personal safety, career readiness and document trust.</p>
+          <p className="max-w-sm text-sm leading-7 text-[#8e887d]">
+            A collection of projects across personal safety, career readiness, applied AI, analytics, and backend systems.
+          </p>
         </div>
 
         <motion.div
@@ -29,12 +32,12 @@ export function Projects() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.12 }}
-          className="grid grid-cols-1 gap-5 lg:grid-cols-3"
+          className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3"
         >
           {projects.map((project, index) => (
             <motion.article key={project.id} variants={staggerItem} className="lux-project-shell">
               <div className="lux-project-topline">
-                <span>0{index + 1} / 03</span>
+                <span>{String(index + 1).padStart(2, "0")} / {projectCount}</span>
                 <div className="flex items-center gap-2">
                   {project.githubUrl && (
                     <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} source code`} className="lux-project-icon" onClick={(event) => event.stopPropagation()}>
