@@ -2,20 +2,32 @@
 
 A personal portfolio built with Next.js, React, TypeScript, Tailwind CSS, and Framer Motion.
 
-It presents my education, technical skills, internships, selected projects, and IEEE research publication.
+It presents my education, technical skills, three internships, selected projects, and IEEE research publication.
 
-## Featured work
+## Internship experience
 
-- **SafePulse** — Personal safety check-ins, location sharing, and emergency email alerts. [Code](https://github.com/aashya-madhan/SafePulse) · [Live demo](https://safe-pulse-chi.vercel.app)
-- **PrepForge** — Placement preparation and resume-to-job-description analysis. [Code](https://github.com/aashya-madhan/PrepForge) · [Live demo](https://prep-forge-sand.vercel.app)
-- **VendorSaathi AI** — AI-powered business support and government-scheme information retrieval for street vendors. [Code](https://github.com/aashya-madhan/VendorSaathi_AI) · [Live demo](https://vendorsaathi-ai.streamlit.app/)
+- **Emerging Technologies Intern — Edunet Foundation / AICTE / IBM SkillsBuild** (12 Oct–13 Nov 2026): VendorSaathi AI.
+- **Infosys Springboard Internship 6.0 (B3)** (15 Sep–25 Nov 2025): SkillBridge, a platform assignment to connect volunteers with NGOs.
+- **Frontend Web Development Intern — Edunet Foundation / AICTE / IBM SkillsBuild** (21 Aug–30 Sep 2025): Dishcovery, an interactive recipe finder.
+
+## Projects
+
+- [SafePulse](https://github.com/aashya-madhan/SafePulse) — Personal safety check-ins, location sharing, and emergency email alerts. [Live demo](https://safe-pulse-chi.vercel.app)
+- [PrepForge](https://github.com/aashya-madhan/PrepForge) — Placement preparation and resume-to-job-description analysis. [Live demo](https://prep-forge-sand.vercel.app)
+- [VendorSaathi AI](https://github.com/aashya-madhan/VendorSaathi_AI) — AI-assisted business support and government-scheme information retrieval for street vendors. [Live demo](https://vendorsaathi-ai.streamlit.app/)
+- [VerifAura](https://github.com/aashya-madhan/VerifAura) — Experimental document manipulation analysis using ELA and a CNN. [Live demo](https://verifaura-ai.onrender.com)
+- [CareFlow](https://github.com/aashya-madhan/CareFlow) — Hospital appointment, no-show, and operational analytics.
+- [CLVForge](https://github.com/aashya-madhan/CLVForge) — Customer lifetime value modelling, cohort analysis, segmentation, and AI insights.
+- [Distributed Job Scheduler](https://github.com/aashya-madhan/Distributed-Job-Scheduler) — Job scheduling, worker execution, queues, and live status updates.
+- [ChurnSight](https://github.com/aashya-madhan/ChurnSight) — Subscription engagement analytics and rule-based churn-risk scoring.
+- [Dishcovery — Interactive Recipe Finder](https://github.com/aashya-madhan/Interactive-Recipe-Finder-) — Recipe discovery with search and dietary filters. [Live demo](https://monumental-crepe-2e074f.netlify.app/)
 
 ## Portfolio sections
 
 - About and contact information
 - Technical skills
-- Experience and research
-- Selected projects with detail modals
+- Three internship experiences and research publication
+- Project cards with detail modals
 - Resume link
 
 ## Tech stack
@@ -29,16 +41,12 @@ It presents my education, technical skills, internships, selected projects, and 
 
 ## Run locally
 
-Clone the actual portfolio repository:
-
 ```bash
 git clone https://github.com/aashya-madhan/Aashya-Madhan-Portfolio.git
 cd Aashya-Madhan-Portfolio
 npm install
 npm run dev
 ```
-
-Open the local URL printed by Next.js (the project may configure a custom port).
 
 ## Update portfolio content
 
@@ -47,7 +55,7 @@ Open the local URL printed by Next.js (the project may configure a custom port).
 - `src/data/projects.ts` — project descriptions, technology stacks, images, and links
 - `src/data/skills.ts` — skills grouped by category
 
-Project images are stored in `public/projects/`. If a project has no image yet, its card will render without a cover image.
+Project images are stored in `public/projects/`. Projects without a supplied image render without a cover image.
 
 ## Author
 
