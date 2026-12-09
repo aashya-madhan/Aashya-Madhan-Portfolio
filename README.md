@@ -22,7 +22,13 @@ A premium, elegant developer portfolio built with Next.js, featuring a sophistic
 - **Language**: TypeScript 5
 - **Image Optimization**: Sharp
 
-## 📂 Project Structure
+- [SafePulse](https://github.com/aashya-madhan/SafePulse) — Personal safety check-ins, location sharing, and emergency email alerts. [Live demo](https://safe-pulse-chi.vercel.app)
+- [PrepForge](https://github.com/aashya-madhan/PrepForge) — Placement preparation and resume-to-job-description analysis. [Live demo](https://prep-forge-sand.vercel.app)
+- [VendorSaathi AI](https://github.com/aashya-madhan/VendorSaathi_AI) — AI-assisted business support and government-scheme information retrieval for street vendors. [Live demo](https://vendorsaathi-ai.streamlit.app/)
+- [VerifAura](https://github.com/aashya-madhan/VerifAura) — Experimental document manipulation analysis using ELA and a CNN. [Live demo](https://verifaura-ai.onrender.com)
+- [CareFlow](https://github.com/aashya-madhan/CareFlow) — Hospital appointment, no-show, and operational analytics.
+- [Distributed Job Scheduler](https://github.com/aashya-madhan/Distributed-Job-Scheduler) — Job scheduling, worker execution, queues, and live status updates.
+
 
 ```
 portfolio-main/

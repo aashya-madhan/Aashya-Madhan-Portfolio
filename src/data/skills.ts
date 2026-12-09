@@ -20,8 +20,8 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "React.js", icon: `${DI}/react/react-original.svg` },
       { name: "Node.js", icon: `${DI}/nodejs/nodejs-original.svg` },
-      { name: "Express.js", icon: `${DI}/express/express-original.svg` },
-      { name: "Flask", icon: `${DI}/flask/flask-original.svg` },
+      { name: "Express.js", icon: `${SI}/express/FFFFFF` },
+      { name: "Flask", icon: `${SI}/flask/FFFFFF` },
       { name: "REST APIs", icon: `${SI}/swagger/85EA2D` },
       // JWT icon was black (#000000) and invisible on the dark background
       { name: "JWT", icon: `${SI}/jsonwebtokens/D63AFF` },
@@ -32,8 +32,9 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "MongoDB", icon: `${DI}/mongodb/mongodb-original.svg` },
       { name: "MySQL", icon: `${DI}/mysql/mysql-original.svg` },
+      { name: "SQLite", icon: `${SI}/sqlite/44A1D6` },
       { name: "Git", icon: `${DI}/git/git-original.svg` },
-      { name: "GitHub", icon: `${DI}/github/github-original.svg` },
+      { name: "GitHub", icon: `${SI}/github/FFFFFF` },
       { name: "Postman", icon: `${SI}/postman/FF6C37` },
       { name: "CI/CD", icon: `${DI}/githubactions/githubactions-original.svg` },
     ],
@@ -41,8 +42,14 @@ export const skillCategories: SkillCategory[] = [
   {
     category: "AI & Computer Vision",
     skills: [
-      { name: "OpenCV", icon: `${DI}/opencv/opencv-original.svg` },
-      { name: "PyMuPDF", icon: `${DI}/python/python-original.svg` },
+      { name: "JWT Authentication", icon: `${SI}/jsonwebtokens/D63AFF` },
+      { name: "Socket.IO", icon: `${SI}/socketdotio/FFFFFF` },
+      { name: "IBM watsonx.ai", icon: `https://cdn.jsdelivr.net/npm/simple-icons@9/icons/ibmwatson.svg`, iconClass: "invert" },
+      { name: "IBM Granite", icon: `https://cdn.jsdelivr.net/npm/simple-icons@9/icons/ibmwatson.svg`, iconClass: "invert" },
+      { name: "RAG", icon: `${DI}/python/python-original.svg` },
+      { name: "Agile/Scrum", icon: `${SI}/jira/2D84FF` },
+      { name: "Code Reviews", icon: `${SI}/github/FFFFFF` },
+      { name: "Version Control", icon: `${DI}/git/git-original.svg` },
     ],
   },
 ];

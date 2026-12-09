@@ -8,8 +8,8 @@ import { HeroScene } from "~/components/effects/HeroScene";
 
 const metrics = [
   { value: "9.41", label: "CGPA / 10" },
-  { value: "3", label: "Projects" },
-  { value: "2", label: "Internships" },
+  { value: "6", label: "Projects" },
+  { value: "3", label: "Internships" },
   { value: "1", label: "IEEE Paper" },
 ];
 
@@ -45,7 +45,7 @@ export function Hero() {
           </motion.div>
 
           <motion.p variants={fadeInUp} className="mt-7 max-w-xl text-base leading-8 text-[#aaa69d] md:text-lg">
-            {personalInfo.tagline}. My stack is <span className="text-[#eee5d2]">Python</span>,<span className="text-[#eee5d2]">React.js</span>,<span className="text-[#eee5d2]">Node.js</span> and <span className="text-[#eee5d2]">SQL</span>, backed by two developer internships.
+            {personalInfo.tagline}. My stack is <span className="text-[#eee5d2]">Python</span>,<span className="text-[#eee5d2]">React.js</span>,<span className="text-[#eee5d2]">Node.js</span> and <span className="text-[#eee5d2]">SQL</span>, backed by three developer internships.
           </motion.p>
           <motion.p variants={fadeInUp} className="mt-3 max-w-xl text-sm leading-7 text-[#827d73]">
             Co-author of a published IEEE paper on hybrid deep learning, with 91% prediction accuracy.

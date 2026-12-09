@@ -20,7 +20,7 @@ export function SkillBadge({ skill, className }: SkillBadgeProps) {
         alt=""
         width={20}
         height={20}
-        className="shrink-0"
+        className={cn("shrink-0", skill.iconClass)}
         loading="lazy"
       />
       <span className="text-sm font-medium text-[#F5F1E8]">{skill.name}</span>
