@@ -32,7 +32,7 @@ export const experience: Experience[] = [
   {
     id: "exp-infosys",
     company: "Infosys Springboard",
-    role: "Internship 6.0 (B3) · SkillBridge Project",
+    role: "Infosys Springboard Internship 6.0 (B3)",
     period: "15 Sep 2025 - 25 Nov 2025",
     location: "Internship",
     website: "https://www.infosys.com/",
