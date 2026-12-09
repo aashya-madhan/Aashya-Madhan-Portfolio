@@ -9,7 +9,7 @@ export const personalInfo: PersonalInfo = {
   email: "aashya05@gmail.com",
   location: "Chennai, Tamil Nadu, India",
   profileImage: "",
-  resumeUrl: "/aashya-resume.pdf",
+  resumeUrl: "/AASHYA_SDE.pdf",
   socials: [
     { platform: "GitHub", url: "https://github.com/aashya-madhan", icon: "github" },
     { platform: "LinkedIn", url: "https://www.linkedin.com/in/aashya-madhan01/", icon: "linkedin" },

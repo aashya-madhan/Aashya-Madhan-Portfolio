@@ -64,6 +64,7 @@ export interface SkillCategory {
 export interface Skill {
   name: string;
   icon: string;
+  iconClass?: string;
 }
 
 export interface SiteConfig {

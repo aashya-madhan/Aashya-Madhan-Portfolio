@@ -17,10 +17,8 @@ It presents my education, technical skills, three internships, selected projects
 - [VendorSaathi AI](https://github.com/aashya-madhan/VendorSaathi_AI) — AI-assisted business support and government-scheme information retrieval for street vendors. [Live demo](https://vendorsaathi-ai.streamlit.app/)
 - [VerifAura](https://github.com/aashya-madhan/VerifAura) — Experimental document manipulation analysis using ELA and a CNN. [Live demo](https://verifaura-ai.onrender.com)
 - [CareFlow](https://github.com/aashya-madhan/CareFlow) — Hospital appointment, no-show, and operational analytics.
-- [CLVForge](https://github.com/aashya-madhan/CLVForge) — Customer lifetime value modelling, cohort analysis, segmentation, and AI insights.
 - [Distributed Job Scheduler](https://github.com/aashya-madhan/Distributed-Job-Scheduler) — Job scheduling, worker execution, queues, and live status updates.
-- [ChurnSight](https://github.com/aashya-madhan/ChurnSight) — Subscription engagement analytics and rule-based churn-risk scoring.
-- [Dishcovery — Interactive Recipe Finder](https://github.com/aashya-madhan/Interactive-Recipe-Finder-) — Recipe discovery with search and dietary filters. [Live demo](https://monumental-crepe-2e074f.netlify.app/)
+
 
 ## Portfolio sections
 
