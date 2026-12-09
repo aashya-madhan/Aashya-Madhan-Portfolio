@@ -1,26 +1,17 @@
-
 import { PersonalInfo } from "~/types/data";
 
 export const personalInfo: PersonalInfo = {
   name: "Aashya Madhan",
-  title: "Full-Stack Developer · ML Researcher",
-  tagline: "I build full-stack web apps, and the machine learning behind smarter ones",
+  title: "Software Developer · Full-Stack & AI Applications",
+  tagline: "Building practical full-stack applications and AI-powered tools",
   bio:
-    "I build software that holds up when real people use it. As a Computer Science student at SRM Institute of Science and Technology (9.41 CGPA), I take projects from database to deployment using React, Node.js, Express and MongoDB. Internships at Infosys Springboard and IBM SkillsBuild taught me to work the way real engineering teams do: Agile sprints, code reviews and CI/CD.\n\nI'm equally drawn to machine learning. My research on campus placement prediction, a hybrid TCN–TabTransformer model that reached 91% accuracy, was published at IEEE ICC-CNS. That research habit shapes how I build: I test assumptions, measure results and iterate.",
+    "I'm a Computer Science undergraduate at SRM Institute of Science and Technology with a 9.41/10 CGPA. I work with React.js, Node.js, Express.js, Python, and databases to build full-stack applications, REST APIs, and AI-powered tools.\n\nI have completed three internships: Emerging Technologies with Edunet Foundation (IBM SkillsBuild), Frontend Web Development with Edunet Foundation (IBM SkillsBuild), and the Infosys Springboard Internship 6.0 (B3) SkillBridge project. I also co-authored an IEEE ICC-CNS 2026 paper on campus placement prediction.",
   email: "aashya05@gmail.com",
   location: "Chennai, Tamil Nadu, India",
   profileImage: "",
   resumeUrl: "/AASHYA_SDE.pdf",
   socials: [
-    {
-      platform: "GitHub",
-      url: "https://github.com/aashya-madhan",
-      icon: "github",
-    },
-    {
-      platform: "LinkedIn",
-      url: "https://www.linkedin.com/in/aashya-madhan01",
-      icon: "linkedin",
-    },
+    { platform: "GitHub", url: "https://github.com/aashya-madhan", icon: "github" },
+    { platform: "LinkedIn", url: "https://www.linkedin.com/in/aashya-madhan01/", icon: "linkedin" },
   ],
 };
