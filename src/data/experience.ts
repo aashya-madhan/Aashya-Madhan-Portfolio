@@ -21,7 +21,7 @@ export const experience: Experience[] = [
     role: "Emerging Technologies Intern",
     period: "12 Oct 2026 - 13 Nov 2026",
     location: "Internship",
-    website: "https://skillsbuild.org/",
+    website: "https://drive.google.com/file/d/1JV5d0F8DXekm1WaHMAEwxaz-66fG6GPw/view?usp=sharing",
     highlights: [
       "Completed a four-week Emerging Technologies internship covering Agentic AI, Cyber Security, and Quantum Computing",
       "Developed VendorSaathi AI, an AI-assisted application for street-vendor business profiles, promotional content, local SEO suggestions, and digitalization guidance",
@@ -35,7 +35,7 @@ export const experience: Experience[] = [
     role: "Infosys Springboard Internship 6.0 (B3)",
     period: "15 Sep 2025 - 25 Nov 2025",
     location: "Internship",
-    website: "https://www.infosys.com/",
+    website: "https://drive.google.com/file/d/1ZDu3THgVJ6-qU0PevPHMC_uf_mNQQTKE/view?usp=sharing",
     highlights: [
       "Completed the SkillBridge assignment: development of a platform to connect volunteers with NGOs",
       "Project work included role-based accounts, opportunity management, applications, and tracking",
@@ -49,7 +49,7 @@ export const experience: Experience[] = [
     role: "Frontend Web Development Intern",
     period: "21 Aug 2025 - 30 Sep 2025",
     location: "Internship",
-    website: "https://skillsbuild.org/",
+    website: "https://drive.google.com/file/d/1uCl9uC7dpSwjjfGXBrwF_NBpsTDsd6qp/view?usp=sharing",
     highlights: [
       "Completed a six-week Front End Web Development internship",
       "Built Dishcovery, an interactive recipe finder with recipe discovery, cuisine and meal-type search, dietary filters, and recipe details",

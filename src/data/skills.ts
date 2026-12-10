@@ -38,15 +38,28 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     category: "Technologies & Methodologies",
-    skills: [
-      { name: "JWT Authentication", icon: `${SI}/jsonwebtokens/D63AFF` },
-      { name: "Socket.IO", icon: `${SI}/socketdotio/010101` },
-      { name: "IBM watsonx.ai", icon: `${SI}/ibm/054ADA` },
-      { name: "IBM Granite", icon: `${SI}/ibm/054ADA` },
-      { name: "RAG", icon: `${DI}/python/python-original.svg` },
-      { name: "Agile/Scrum", icon: `${SI}/jira/0052CC` },
-      { name: "Code Reviews", icon: `${DI}/github/github-original.svg` },
-      { name: "Version Control", icon: `${DI}/git/git-original.svg` },
+skills: [
+  { name: "JWT Authentication", icon: `${SI}/jsonwebtokens/D63AFF` },
+  { name: "Socket.IO", icon: `${SI}/socketdotio/010101` },
+
+  {
+    name: "IBM watsonx.ai",
+    icon: "https://api.iconify.design/simple-icons/ibm.svg?color=%23ffffff"
+  },
+  {
+    name: "IBM Granite",
+    icon: "https://api.iconify.design/simple-icons/ibm.svg?color=%2300A3E0"
+  },
+
+  { name: "RAG", icon: `${DI}/python/python-original.svg` },
+  { name: "Agile/Scrum", icon: `${SI}/jira/0052CC` },
+
+  {
+    name: "Code Reviews",
+    icon: "https://api.iconify.design/lucide/git-pull-request.svg?color=%23ffffff"
+  },
+
+  { name: "Version Control", icon: `${DI}/git/git-original.svg` },
     ],
   },
 ];
