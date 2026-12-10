@@ -25,6 +25,8 @@ export interface ProjectHighlight {
 export interface Project {
   id: string;
   title: string;
+  /** Short summary shown on the project card (~120–140 chars). Falls back to description if absent. */
+  summary?: string;
   description: string;
   techStack: string[];
   liveUrl?: string;
@@ -33,6 +35,7 @@ export interface Project {
   image: string;
   featured: boolean;
   disabled?: boolean;
+  inProgress?: boolean;
   highlights?: ProjectHighlight[];
   screenshots?: string[];
   modalContent?: {

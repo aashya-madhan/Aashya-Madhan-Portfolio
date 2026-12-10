@@ -949,3 +949,10 @@ body::before {
   transform: translateY(-1px);
   text-decoration: none;
 }
+
+/* Scroll offset so the fixed navbar (top: 1rem, ~44px tall = ~60px bottom edge)
+   does not cover section headings when navigating via anchor links.
+   120px = navbar bottom edge (~60px) + heading clearance (~60px). */
+section[id] {
+  scroll-margin-top: 120px;
+}

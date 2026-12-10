@@ -11,8 +11,35 @@ interface ProjectCardProps {
   className?: string;
 }
 
+/** Shown when a project has no image yet. Same container size as the real preview. */
+function ImagePlaceholder({ project }: { project: Project }) {
+  return (
+    <div className="mb-4 rounded-lg overflow-hidden border border-[#2A2A2A] bg-[#111111] w-full h-48 flex flex-col items-center justify-center gap-3">
+      {/* Small tech icons from existing CDN sources */}
+      <div className="flex items-center gap-3 opacity-50">
+        <img
+          src="https://cdn.simpleicons.org/flask/FFFFFF"
+          alt="Flask"
+          className="w-6 h-6 object-contain"
+        />
+        <img
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/postgresql/postgresql-original.svg"
+          alt="PostgreSQL"
+          className="w-6 h-6 object-contain"
+        />
+      </div>
+      <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#555]">
+        In development
+      </span>
+    </div>
+  );
+}
+
 export function ProjectCard({ project, onClick, isSelected, className }: ProjectCardProps) {
   const isDisabled = project.disabled;
+  const hasImage = Boolean(project.image);
+  // Use short summary on card if provided; fall back to full description
+  const cardText = project.summary ?? project.description;
 
   return (
     <div
@@ -56,25 +83,29 @@ export function ProjectCard({ project, onClick, isSelected, className }: Project
         </div>
       </div>
 
-      {/* Project Cover Image */}
-      {!isDisabled && project.image && (
-        <div className="mb-4 rounded-lg overflow-hidden border border-[#2A2A2A] bg-[#111111]">
-          <img
-            src={project.image}
-            alt={`${project.title} preview`}
-            className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
-          />
-        </div>
+      {/* Project Cover Image — or placeholder if no image */}
+      {!isDisabled && (
+        hasImage ? (
+          <div className="mb-4 rounded-lg overflow-hidden border border-[#2A2A2A] bg-[#111111]">
+            <img
+              src={project.image}
+              alt={`${project.title} preview`}
+              className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+          </div>
+        ) : (
+          <ImagePlaceholder project={project} />
+        )
       )}
 
-      {/* Truncated description */}
+      {/* Truncated description (uses summary if available) */}
       <p
         className={cn(
           "text-sm leading-relaxed line-clamp-3 mb-4",
           isDisabled ? "text-[#444]" : "text-[#B8B5AE]"
         )}
       >
-        {project.description}
+        {cardText}
       </p>
 
       {/* Key technologies - show only first 3 */}

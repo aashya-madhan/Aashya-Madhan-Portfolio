@@ -37,7 +37,14 @@ export function Projects() {
           {projects.map((project, index) => (
             <motion.article key={project.id} variants={staggerItem} className="lux-project-shell">
               <div className="lux-project-topline">
-                <span>{String(index + 1).padStart(2, "0")} / {projectCount}</span>
+                <span className="flex items-center gap-2">
+                  <span>{String(index + 1).padStart(2, "0")} / {projectCount}</span>
+                  {project.inProgress && (
+                    <span className="rounded-full border border-[#403522] bg-[#C5A568]/[0.07] px-2 py-0.5 font-mono text-[9px] uppercase tracking-[0.14em] text-[#c5a568]">
+                      In progress
+                    </span>
+                  )}
+                </span>
                 <div className="flex items-center gap-2">
                   {project.githubUrl && (
                     <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} source code`} className="lux-project-icon" onClick={(event) => event.stopPropagation()}>

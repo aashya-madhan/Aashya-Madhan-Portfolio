@@ -6,9 +6,9 @@ import { AnimatedSection } from "~/components/ui/AnimatedSection";
 import { SectionHeading } from "~/components/ui/SectionHeading";
 
 const stats = [
-  { value: "30%", label: "Less manual data entry (skillbridge project)" }, // TODO(Aashya): confirm which project this metric comes from, or replace with a verifiable stat.
-  { value: "15%", label: "Faster page loads (discovery project)" }, // TODO(Aashya): confirm which project this metric comes from, or replace with a verifiable stat.
-  { value: "5 / Live", label: "Deployed projects" },
+  { value: "109+", label: "Interview questions (PrepForge)" },
+  { value: "99.6%", label: "Model size reduction (VerifAura)" },
+  { value: "5", label: "Live deployed projects" },
   { value: "91.84%", label: "Blind-test accuracy (IEEE)" },
 ];
 

@@ -56,7 +56,7 @@ export function Hero() {
               View my work <ArrowUpRight size={16} />
             </a>
             <a href="#contact" className="lux-secondary-link">Get in touch</a>
-            <a href={personalInfo.resumeUrl} target="_blank" rel="noopener noreferrer" className="lux-icon-link" aria-label="Open resume">
+            <a href={personalInfo.resumeUrl} target="_blank" rel="noopener noreferrer" className="lux-icon-link" aria-label="Open resume (PDF)" title="Open resume">
               <ArrowUpRight size={18} />
             </a>
           </motion.div>

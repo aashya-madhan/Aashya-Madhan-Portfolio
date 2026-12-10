@@ -121,10 +121,15 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               {/* Project Title */}
               <h2
                 id="modal-title"
-                className="text-3xl md:text-4xl font-bold text-[#F5F1E8] mb-4"
+                className="text-3xl md:text-4xl font-bold text-[#F5F1E8] mb-2"
               >
                 {project.title}
               </h2>
+              {project.inProgress && (
+                <span className="inline-flex mb-4 rounded-full border border-[#403522] bg-[#C5A568]/[0.07] px-3 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-[#c5a568]">
+                  In progress
+                </span>
+              )}
 
               {/* Introduction */}
               {project.modalContent?.introduction && (

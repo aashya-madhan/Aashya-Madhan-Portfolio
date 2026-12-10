@@ -4,6 +4,7 @@ export const projects: Project[] = [
   {
     id: "safepulse",
     title: "SafePulse",
+    summary: "Personal safety app with timed check-ins, live GPS tracking, and automatic emergency email alerts.",
     description: "A personal safety application with authentication, trusted-contact management, browser location sharing, safety countdowns, and emergency email alerts.",
     techStack: ["React.js", "Node.js", "Express.js", "JWT", "Leaflet", "Resend API"],
     githubUrl: "https://github.com/aashya-madhan/SafePulse",
@@ -27,6 +28,7 @@ export const projects: Project[] = [
   {
     id: "prepforge",
     title: "PrepForge",
+    summary: "Placement-prep platform with 109+ interview questions, mock interviews, roadmaps, and a resume analyzer.",
     description: "A placement-preparation platform with technical and non-technical interview questions and a resume analyzer that compares candidate profiles with job-description keywords.",
     techStack: ["React.js", "Node.js", "Express.js", "MongoDB"],
     githubUrl: "https://github.com/aashya-madhan/PrepForge",
@@ -50,6 +52,7 @@ export const projects: Project[] = [
   {
     id: "verifaura",
     title: "VerifAura",
+    summary: "Document forgery detection using Error Level Analysis and a lightweight CNN, with PDF/DOCX/PPTX support.",
     description: "An experimental document-manipulation analysis application combining Error Level Analysis (ELA) with a lightweight CNN. Supports image and document-processing workflows. (Hosted on a free tier — first load may take ~30s.)",
     techStack: ["Python", "Flask", "TensorFlow", "CNN", "Pillow", "PyMuPDF"],
     githubUrl: "https://github.com/aashya-madhan/VerifAura",
@@ -74,6 +77,7 @@ export const projects: Project[] = [
   {
     id: "vendorsaathi-ai",
     title: "VendorSaathi AI",
+    summary: "AI growth copilot for street vendors, with RAG-based answers on government schemes via IBM Granite.",
     description: "An AI-assisted growth copilot for street vendors with business-profile generation, promotional content, local SEO suggestions, digitalization guidance, and government-scheme question answering.",
     techStack: ["Python", "Streamlit", "IBM Granite", "RAG", "SQLite"],
     githubUrl: "https://github.com/aashya-madhan/VendorSaathi_AI",
@@ -98,20 +102,23 @@ export const projects: Project[] = [
   {
     id: "careflow",
     title: "CareFlow",
+    summary: "Hospital analytics app for appointment no-shows, capacity, wait times, and patient risk scoring.",
     description: "A hospital appointment and operational analytics application covering no-show patterns, capacity, workload, waiting times, patient demographics, and appointment management.",
     techStack: ["Python", "Flask", "PostgreSQL", "SQLAlchemy", "Jinja2", "Chart.js"],
     githubUrl: "https://github.com/aashya-madhan/CareFlow",
     // TODO(Aashya): add live demo link if deployed
-    image: "/projects/careflow.jpg",
+    // image intentionally omitted — preview uses in-development placeholder
+    image: "",
+    inProgress: true,
     featured: true,
     highlights: [
       { icon: "ChartNoAxesCombined", label: "Analytics", detail: "No-show and operational dashboards" },
       { icon: "CalendarDays", label: "Appointments", detail: "Appointment creation and management" },
       { icon: "FileSpreadsheet", label: "Reports", detail: "CSV import and report exports" },
     ],
-    screenshots: ["/projects/careflow-1.jpg", "/projects/careflow-2.jpg", "/projects/careflow-3.jpg"],
+    screenshots: [],
     modalContent: {
-      introduction: "A web application for exploring hospital appointment no-shows and operational patterns.",
+      introduction: "A web application for exploring hospital appointment no-shows and operational patterns. Currently in development.",
       problemStatement: "Healthcare teams need visibility into appointment attendance, capacity, patient patterns, and operational workload.",
       contribution: "Built a Flask and PostgreSQL application with analytics, appointment workflows, patient views, and reporting.",
       features: ["No-show analysis dashboards", "Capacity and workload analysis", "Patient demographic analysis", "Appointment CRUD", "CSV import and report export", "Rule-based appointment risk scoring"],
@@ -121,6 +128,7 @@ export const projects: Project[] = [
   {
     id: "dishcovery",
     title: "Dishcovery — Interactive Recipe Finder",
+    summary: "Responsive recipe finder with cuisine, meal-type, and dietary filters, built in vanilla JavaScript.",
     description: "A responsive recipe-discovery interface built during a frontend web development internship, with recipe search, cuisine and meal-type discovery, dietary filters, and recipe details.",
     techStack: ["HTML", "CSS", "JavaScript"],
     githubUrl: "https://github.com/aashya-madhan/Interactive-Recipe-Finder-",
