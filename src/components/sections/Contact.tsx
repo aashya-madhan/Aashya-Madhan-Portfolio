@@ -38,7 +38,7 @@ export function Contact() {
             </div>
             <h3 className="text-xl font-bold text-[#F5F1E8] mb-3">Location</h3>
             <p className="text-sm text-[#858585]">{personalInfo.location}</p>
-            <p className="text-xs text-[#707070] mt-2">Available for remote work</p>
+            <p className="text-xs text-[#707070] mt-2">Available for On-site , Hybrid & remote works</p>
           </div>
 
           {/* Social Links Card */}
