@@ -12,24 +12,33 @@ interface ProjectCardProps {
 }
 
 /** Shown when a project has no image yet. Same container size as the real preview. */
-function ImagePlaceholder({ project }: { project: Project }) {
+function ImagePlaceholder() {
   return (
     <div className="mb-4 rounded-lg overflow-hidden border border-[#2A2A2A] bg-[#111111] w-full h-48 flex flex-col items-center justify-center gap-3">
-      {/* Small tech icons from existing CDN sources */}
-      <div className="flex items-center gap-3 opacity-50">
+      {/* Fixed-size tech icons — explicit width/height prevent stretching */}
+      <div className="flex items-center gap-3 opacity-50 shrink-0">
         <img
           src="https://cdn.simpleicons.org/flask/FFFFFF"
           alt="Flask"
-          className="w-6 h-6 object-contain"
+          width={36}
+          height={36}
+          style={{ width: 36, height: 36, objectFit: "contain", flexShrink: 0 }}
+          loading="lazy"
         />
         <img
           src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/postgresql/postgresql-original.svg"
           alt="PostgreSQL"
-          className="w-6 h-6 object-contain"
+          width={36}
+          height={36}
+          style={{ width: 36, height: 36, objectFit: "contain", flexShrink: 0 }}
+          loading="lazy"
         />
       </div>
-      <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#555]">
+      <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#85785f]">
         In development
+      </span>
+      <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-[#4a4540]">
+        Screenshots &amp; live demo coming soon
       </span>
     </div>
   );
@@ -94,7 +103,7 @@ export function ProjectCard({ project, onClick, isSelected, className }: Project
             />
           </div>
         ) : (
-          <ImagePlaceholder project={project} />
+          <ImagePlaceholder />
         )
       )}
 

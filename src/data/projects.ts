@@ -106,9 +106,8 @@ export const projects: Project[] = [
     description: "A hospital appointment and operational analytics application covering no-show patterns, capacity, workload, waiting times, patient demographics, and appointment management.",
     techStack: ["Python", "Flask", "PostgreSQL", "SQLAlchemy", "Jinja2", "Chart.js"],
     githubUrl: "https://github.com/aashya-madhan/CareFlow",
-    // TODO(Aashya): add live demo link if deployed
-    // image intentionally omitted — preview uses in-development placeholder
-    image: "",
+    liveUrl: "",
+    image: "/projects/careflow.jpg",
     inProgress: true,
     featured: true,
     highlights: [
@@ -116,7 +115,7 @@ export const projects: Project[] = [
       { icon: "CalendarDays", label: "Appointments", detail: "Appointment creation and management" },
       { icon: "FileSpreadsheet", label: "Reports", detail: "CSV import and report exports" },
     ],
-    screenshots: [],
+    screenshots: ["/projects/careflow-1.jpg", "/projects/careflow-2.jpg", "/projects/careflow-3.jpg"],
     modalContent: {
       introduction: "A web application for exploring hospital appointment no-shows and operational patterns. Currently in development.",
       problemStatement: "Healthcare teams need visibility into appointment attendance, capacity, patient patterns, and operational workload.",
