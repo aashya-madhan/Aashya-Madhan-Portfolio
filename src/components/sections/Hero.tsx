@@ -45,10 +45,10 @@ export function Hero() {
           </motion.div>
 
           <motion.p variants={fadeInUp} className="mt-7 max-w-xl text-base leading-8 text-[#aaa69d] md:text-lg">
-            {personalInfo.tagline}. My stack is <span className="text-[#eee5d2]">Python</span>,<span className="text-[#eee5d2]">React.js</span>,<span className="text-[#eee5d2]">Node.js</span> and <span className="text-[#eee5d2]">SQL</span>, backed by three developer internships.
+            Building practical full-stack applications and AI-powered tools with <span className="text-[#eee5d2]">Python</span>, <span className="text-[#eee5d2]">React.js</span>, <span className="text-[#eee5d2]">Node.js</span>, and <span className="text-[#eee5d2]">SQL/MongoDB</span>, backed by three industry internship programs.
           </motion.p>
           <motion.p variants={fadeInUp} className="mt-3 max-w-xl text-sm leading-7 text-[#827d73]">
-            Co-author of a published IEEE paper on hybrid deep learning, with 91% prediction accuracy.
+            Co-author of a published IEEE paper on hybrid deep learning, achieving 91.84% blind-test accuracy.
           </motion.p>
 
           <motion.div variants={fadeInUp} className="mt-9 flex flex-wrap items-center gap-3">
@@ -83,9 +83,9 @@ export function Hero() {
             <span>01 / 03</span><span>Selected dimensions</span>
           </div>
           <div className="hero-scene-caption hero-caption-bottom">
-            <span>Curiosity</span><span className="h-px w-8 bg-[#806c48]" /><span>Craft</span><span className="h-px w-8 bg-[#806c48]" /><span>Code</span>
+            <span>Full-Stack</span><span className="h-px w-8 bg-[#806c48]" /><span>Applied AI</span><span className="h-px w-8 bg-[#806c48]" /><span>Research</span>
           </div>
-          <div className="hero-orbit-note"><Sparkles size={13} /> Built with intention</div>
+          <div className="hero-orbit-note"><Sparkles size={13} /> Shipping end-to-end products</div>
         </motion.div>
 
         <motion.div initial="hidden" animate="visible" variants={fadeInUp} className="hero-metrics md:col-span-2">

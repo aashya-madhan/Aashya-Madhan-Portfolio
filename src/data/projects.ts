@@ -21,6 +21,7 @@ export const projects: Project[] = [
       problemStatement: "Manually communicating a safety status can be unreliable during commuting, travel, or other activities.",
       contribution: "Built a React frontend and Node.js/Express backend with authentication, safety-session workflows, location updates, contact management, and email alerts.",
       features: ["JWT signup and login", "Safety countdown and check-in workflow", "Browser geolocation and interactive map", "Emergency alerts through Resend", "Trusted-contact management"],
+      keychallenge: "Making the alert fire reliably without depending on the user. The server owns the timer lifecycle, so if a check-in doesn't arrive before expiry, it triggers the emergency email with the last known GPS location on its own. PIN-verified check-ins prevent a session from being closed by accident, and a one-tap Panic SOS bypasses the countdown.",
     },
   },
   {
@@ -43,6 +44,31 @@ export const projects: Project[] = [
       problemStatement: "Preparation resources can be scattered, and candidates may not know which skills are relevant to a specific role.",
       contribution: "Built a React frontend and Node.js backend with question organization and resume-analysis workflows.",
       features: ["Technical and non-technical question sets", "Question organization by domain", "Resume analysis against job-description keywords", "Personalized match feedback"],
+      keychallenge: "Consolidating eight separate preparation workflows into one consistent dashboard: roadmaps, a 109+ question bank, mock interviews, a resume analyzer, notes, flashcards, a checklist, and analytics. That meant designing a shared MongoDB user model, role-based access (user/admin), and a REST API secured with JWT, express-validator, and Helmet.js.",
+    },
+  },
+  {
+    id: "verifaura",
+    title: "VerifAura",
+    description: "An experimental document-manipulation analysis application combining Error Level Analysis (ELA) with a lightweight CNN. Supports image and document-processing workflows. (Hosted on a free tier — first load may take ~30s.)",
+    techStack: ["Python", "Flask", "TensorFlow", "CNN", "Pillow", "PyMuPDF"],
+    githubUrl: "https://github.com/aashya-madhan/VerifAura",
+    liveUrl: "https://verifaura-ai.onrender.com",
+    image: "/projects/verifaura.jpg",
+    featured: true,
+    highlights: [
+      { icon: "ScanSearch", label: "ELA Analysis", detail: "Visualize image compression inconsistencies" },
+      { icon: "BrainCircuit", label: "CNN Classification", detail: "Classify ELA representations as authentic or potentially forged" },
+      { icon: "FileText", label: "Document Processing", detail: "Process supported PDF, DOCX, and PPTX inputs" },
+    ],
+    screenshots: ["/projects/verifaura-1.jpg", "/projects/verifaura-2.jpg", "/projects/verifaura-3.jpg"],
+    modalContent: {
+      introduction: "An experimental tool that explores document tampering indicators using ELA preprocessing and CNN classification.",
+      problemStatement: "Visual inspection alone may not reveal all image-editing or document-manipulation traces.",
+      contribution: "Implemented an ELA and CNN pipeline with a Flask interface and document-processing support.",
+      features: ["ELA image generation", "CNN-based classification", "Image upload analysis", "PDF, DOCX, and PPTX processing", "Confidence and visualization output"],
+      challenges: "Model performance depends on dataset and manipulation type; predictions are indicators rather than forensic proof.",
+      keychallenge: "Keeping forgery detection lightweight enough to deploy on a free CPU tier. A compact ~50K-parameter CNN with global average pooling cut the model size from 97 MB to 0.37 MB (99.6% smaller) while keeping 80%+ accuracy on CASIA v2.0. A unified pipeline rasterizes PDF, DOCX, and PPTX files into images so the same ELA + CNN check works across every format.",
     },
   },
   {
@@ -66,29 +92,7 @@ export const projects: Project[] = [
       problemStatement: "Small vendors may need accessible support to promote their businesses and understand relevant schemes.",
       contribution: "Built a Streamlit application using IBM Granite and retrieval over government PDF documents, alongside business-content tools.",
       features: ["Business profile generation", "Promotional content generation", "Local SEO suggestions", "Digitalization checklist", "RAG-based scheme question answering"],
-    },
-  },
-  {
-    id: "verifaura",
-    title: "VerifAura",
-    description: "An experimental document-manipulation analysis application combining Error Level Analysis (ELA) with a lightweight CNN. Supports image and document-processing workflows.",
-    techStack: ["Python", "Flask", "TensorFlow", "CNN", "Pillow", "PyMuPDF"],
-    githubUrl: "https://github.com/aashya-madhan/VerifAura",
-    liveUrl: "https://verifaura-ai.onrender.com",
-    image: "/projects/verifaura.jpg",
-    featured: true,
-    highlights: [
-      { icon: "ScanSearch", label: "ELA Analysis", detail: "Visualize image compression inconsistencies" },
-      { icon: "BrainCircuit", label: "CNN Classification", detail: "Classify ELA representations as authentic or potentially forged" },
-      { icon: "FileText", label: "Document Processing", detail: "Process supported PDF, DOCX, and PPTX inputs" },
-    ],
-    screenshots: ["/projects/verifaura-1.jpg", "/projects/verifaura-2.jpg", "/projects/verifaura-3.jpg"],
-    modalContent: {
-      introduction: "An experimental tool that explores document tampering indicators using ELA preprocessing and CNN classification.",
-      problemStatement: "Visual inspection alone may not reveal all image-editing or document-manipulation traces.",
-      contribution: "Implemented an ELA and CNN pipeline with a Flask interface and document-processing support.",
-      features: ["ELA image generation", "CNN-based classification", "Image upload analysis", "PDF, DOCX, and PPTX processing", "Confidence and visualization output"],
-      challenges: "Model performance depends on dataset and manipulation type; predictions are indicators rather than forensic proof.",
+      keychallenge: "Grounding the AI's answers about government schemes in official sources rather than model guesswork. A RAG pipeline retrieves relevant passages from government PDF documents and passes them to IBM Granite, so the answers come from the source text.",
     },
   },
   {
@@ -97,6 +101,7 @@ export const projects: Project[] = [
     description: "A hospital appointment and operational analytics application covering no-show patterns, capacity, workload, waiting times, patient demographics, and appointment management.",
     techStack: ["Python", "Flask", "PostgreSQL", "SQLAlchemy", "Jinja2", "Chart.js"],
     githubUrl: "https://github.com/aashya-madhan/CareFlow",
+    // TODO(Aashya): add live demo link if deployed
     image: "/projects/careflow.jpg",
     featured: true,
     highlights: [
@@ -110,6 +115,7 @@ export const projects: Project[] = [
       problemStatement: "Healthcare teams need visibility into appointment attendance, capacity, patient patterns, and operational workload.",
       contribution: "Built a Flask and PostgreSQL application with analytics, appointment workflows, patient views, and reporting.",
       features: ["No-show analysis dashboards", "Capacity and workload analysis", "Patient demographic analysis", "Appointment CRUD", "CSV import and report export", "Rule-based appointment risk scoring"],
+      keychallenge: "Turning a raw 150 MB CSV dataset into usable insights. The Pandas importer auto-maps column names from both the Kaggle dataset and custom formats. A rule-based risk score (0–99) is recalculated on every appointment save, and an uploaded_by scope isolates each user's data across all queries.",
     },
   },
   {
@@ -132,6 +138,7 @@ export const projects: Project[] = [
       problemStatement: "Finding recipes that match available ingredients and dietary preferences can be time-consuming.",
       contribution: "Built a responsive interface for searching, filtering, and viewing recipe information.",
       features: ["Ingredient, cuisine, and meal-type search", "Dietary filters", "Recipe details", "Responsive layout"],
+      keychallenge: "Combining ingredient, cuisine, meal-type, and dietary filters in plain JavaScript with no framework, while keeping the interface responsive and the results updating smoothly.",
     },
   },
 ];

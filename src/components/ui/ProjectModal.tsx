@@ -238,6 +238,18 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                   </div>
                 )}
 
+              {/* Key Challenge */}
+              {project.modalContent?.keychallenge && (
+                <div className="mb-8">
+                  <h3 className="text-xl font-semibold text-[#F5F1E8] mb-3">
+                    Key Challenge
+                  </h3>
+                  <p className="text-[#B8B5AE] leading-relaxed">
+                    {project.modalContent.keychallenge}
+                  </p>
+                </div>
+              )}
+
               {/* Results */}
               {project.modalContent?.results &&
                 !project.modalContent.results.toLowerCase().includes("coming soon") && (

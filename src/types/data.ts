@@ -42,6 +42,7 @@ export interface Project {
     features?: string[];
     challenges?: string;
     results?: string;
+    keychallenge?: string;
   };
 }
 

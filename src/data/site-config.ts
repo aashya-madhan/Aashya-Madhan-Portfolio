@@ -1,9 +1,9 @@
 import { SiteConfig } from "~/types/data";
 
 export const siteConfig: SiteConfig = {
-  title: "AASHYA MADHAN Portfolio",
+  title: "Aashya Madhan — Full-Stack Developer",
   description:
-    "Full-stack developer and ML researcher building with React, Node.js and MongoDB. IEEE-published. Based in Chennai.",
+    "Full-stack developer building with React, Node.js, Python and SQL/MongoDB. Co-author of a published IEEE paper on deep learning. Based in Chennai.",
   url: "https://aashya-madhan-portfolio.vercel.app",
   ogImage: "/og-image.png",
   author: "Aashya Madhan",
